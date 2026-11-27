@@ -1,402 +1,322 @@
 [
   {
     "id":1,
-    "name":"Acids",
-    "domain":"General"
+    "name":"Acids"
   },
   {
     "id":2,
-    "name":"Alloys",
-    "domain":"General"
+    "name":"Alloys"
   },
   {
     "id":3,
-    "name":"Amphibians",
-    "domain":"General"
+    "name":"Amphibians"
   },
   {
     "id":4,
-    "name":"Animals",
-    "domain":"General"
+    "name":"Animals"
   },
   {
     "id":5,
-    "name":"Archaea",
-    "domain":"General"
+    "name":"Archaea"
   },
   {
     "id":6,
-    "name":"Arachnids",
-    "domain":"General"
+    "name":"Arachnids"
   },
   {
     "id":7,
-    "name":"Asteroids",
-    "domain":"General"
+    "name":"Asteroids"
   },
   {
     "id":8,
-    "name":"Astronomical Objects",
-    "domain":"General"
+    "name":"Astronomical Objects"
   },
   {
     "id":9,
-    "name":"Astronomers",
-    "domain":"General"
+    "name":"Astronomers"
   },
   {
     "id":10,
-    "name":"Bacteria",
-    "domain":"General"
+    "name":"Bacteria"
   },
   {
     "id":11,
-    "name":"Birds",
-    "domain":"General"
+    "name":"Birds"
   },
   {
     "id":12,
-    "name":"Biological Processes",
-    "domain":"General"
+    "name":"Biological Processes"
   },
   {
     "id":13,
-    "name":"Biomes",
-    "domain":"General"
+    "name":"Biomes"
   },
   {
     "id":14,
-    "name":"Bones",
-    "domain":"General"
+    "name":"Bones"
   },
   {
     "id":15,
-    "name":"Botany",
-    "domain":"General"
+    "name":"Botany"
   },
   {
     "id":16,
-    "name":"Chemical Compounds",
-    "domain":"General"
+    "name":"Chemical Compounds"
   },
   {
     "id":17,
-    "name":"Chemical Reactions",
-    "domain":"General"
+    "name":"Chemical Reactions"
   },
   {
     "id":18,
-    "name":"Chemical Elements",
-    "domain":"General"
+    "name":"Chemical Elements"
   },
   {
     "id":19,
-    "name":"Chemical Properties",
-    "domain":"General"
+    "name":"Chemical Properties"
   },
   {
     "id":20,
-    "name":"Chemical Substances",
-    "domain":"General"
+    "name":"Chemical Substances"
   },
   {
     "id":21,
-    "name":"Climate Types",
-    "domain":"General"
+    "name":"Climate Types"
   },
   {
     "id":22,
-    "name":"Clouds",
-    "domain":"General"
+    "name":"Clouds"
   },
   {
     "id":23,
-    "name":"Comets",
-    "domain":"General"
+    "name":"Comets"
   },
   {
     "id":24,
-    "name":"Computer Programming Languages",
-    "domain":"General"
+    "name":"Computer Programming Languages"
   },
   {
     "id":25,
-    "name":"Constellations",
-    "domain":"General"
+    "name":"Constellations"
   },
   {
     "id":26,
-    "name":"Crystals",
-    "domain":"General"
+    "name":"Crystals"
   },
   {
     "id":27,
-    "name":"Crustaceans",
-    "domain":"General"
+    "name":"Crustaceans"
   },
   {
     "id":28,
-    "name":"Diseases",
-    "domain":"General"
+    "name":"Diseases"
   },
   {
     "id":29,
-    "name":"DNA and RNA",
-    "domain":"General"
+    "name":"DNA and RNA"
   },
   {
     "id":30,
-    "name":"Ecological Relationships",
-    "domain":"General"
+    "name":"Ecological Relationships"
   },
   {
     "id":31,
-    "name":"Ecosystems",
-    "domain":"General"
+    "name":"Ecosystems"
   },
   {
     "id":32,
-    "name":"Energy Forms",
-    "domain":"General"
+    "name":"Energy Forms"
   },
   {
     "id":33,
-    "name":"Extinct Animals",
-    "domain":"General"
+    "name":"Extinct Animals"
   },
   {
     "id":34,
-    "name":"Fish",
-    "domain":"General"
+    "name":"Fish"
   },
   {
     "id":35,
-    "name":"Flowers",
-    "domain":"General"
+    "name":"Flowers"
   },
   {
     "id":36,
-    "name":"Fossils",
-    "domain":"General"
+    "name":"Fossils"
   },
   {
     "id":37,
-    "name":"Fungi",
-    "domain":"General"
+    "name":"Fungi"
   },
   {
     "id":38,
-    "name":"Galaxies",
-    "domain":"General"
+    "name":"Galaxies"
   },
   {
     "id":39,
-    "name":"Genetic Disorders",
-    "domain":"General"
+    "name":"Genetic Disorders"
   },
   {
     "id":40,
-    "name":"Geological Features",
-    "domain":"General"
+    "name":"Geological Features"
   },
   {
     "id":41,
-    "name":"Geological Processes",
-    "domain":"General"
+    "name":"Geological Processes"
   },
   {
     "id":42,
-    "name":"Geological Periods",
-    "domain":"General"
+    "name":"Geological Periods"
   },
   {
     "id":43,
-    "name":"Insects",
-    "domain":"General"
+    "name":"Insects"
   },
   {
     "id":44,
-    "name":"Invertebrates",
-    "domain":"General"
+    "name":"Invertebrates"
   },
   {
     "id":45,
-    "name":"Mammals",
-    "domain":"General"
+    "name":"Mammals"
   },
   {
     "id":46,
-    "name":"Marine Organisms",
-    "domain":"General"
+    "name":"Marine Organisms"
   },
   {
     "id":47,
-    "name":"Minerals",
-    "domain":"General"
+    "name":"Minerals"
   },
   {
     "id":48,
-    "name":"Mollusks",
-    "domain":"General"
+    "name":"Mollusks"
   },
   {
     "id":49,
-    "name":"Moon Features",
-    "domain":"General"
+    "name":"Moon Features"
   },
   {
     "id":50,
-    "name":"Mountains",
-    "domain":"General"
+    "name":"Mountains"
   },
   {
     "id":51,
-    "name":"Muscles",
-    "domain":"General"
+    "name":"Muscles"
   },
   {
     "id":52,
-    "name":"Microorganisms",
-    "domain":"General"
+    "name":"Microorganisms"
   },
   {
     "id":53,
-    "name":"Microbial Diseases",
-    "domain":"General"
+    "name":"Microbial Diseases"
   },
   {
     "id":54,
-    "name":"Natural Phenomena",
-    "domain":"General"
+    "name":"Natural Phenomena"
   },
   {
     "id":55,
-    "name":"Nebulae",
-    "domain":"General"
+    "name":"Nebulae"
   },
   {
     "id":56,
-    "name":"Ocean Animals",
-    "domain":"General"
+    "name":"Ocean Animals"
   },
   {
     "id":57,
-    "name":"Ocean Features",
-    "domain":"General"
+    "name":"Ocean Features"
   },
   {
     "id":58,
-    "name":"Oceanography",
-    "domain":"General"
+    "name":"Oceanography"
   },
   {
     "id":59,
-    "name":"Parasites",
-    "domain":"General"
+    "name":"Parasites"
   },
   {
     "id":60,
-    "name":"Planets",
-    "domain":"General"
+    "name":"Planets"
   },
   {
     "id":61,
-    "name":"Plant Species",
-    "domain":"General"
+    "name":"Plant Species"
   },
   {
     "id":62,
-    "name":"Plant Structures",
-    "domain":"General"
+    "name":"Plant Structures"
   },
   {
     "id":63,
-    "name":"Physics Concepts",
-    "domain":"General"
+    "name":"Physics Concepts"
   },
   {
     "id":64,
-    "name":"Physical Forces",
-    "domain":"General"
+    "name":"Physical Forces"
   },
   {
     "id":65,
-    "name":"Physical Phenomena",
-    "domain":"General"
+    "name":"Physical Phenomena"
   },
   {
     "id":66,
-    "name":"Prehistoric Animals",
-    "domain":"General"
+    "name":"Prehistoric Animals"
   },
   {
     "id":67,
-    "name":"Reptiles",
-    "domain":"General"
+    "name":"Reptiles"
   },
   {
     "id":68,
-    "name":"Rocks",
-    "domain":"General"
+    "name":"Rocks"
   },
   {
     "id":69,
-    "name":"Scientific Discoveries",
-    "domain":"General"
+    "name":"Scientific Discoveries"
   },
   {
     "id":70,
-    "name":"Scientific Fields",
-    "domain":"General"
+    "name":"Scientific Fields"
   },
   {
     "id":71,
-    "name":"Scientific Instruments",
-    "domain":"General"
+    "name":"Scientific Instruments"
   },
   {
     "id":72,
-    "name":"Scientific Laws",
-    "domain":"General"
+    "name":"Scientific Laws"
   },
   {
     "id":73,
-    "name":"Scientists",
-    "domain":"General"
+    "name":"Scientists"
   },
   {
     "id":74,
-    "name":"Space Missions",
-    "domain":"General"
+    "name":"Space Missions"
   },
   {
     "id":75,
-    "name":"Stars",
-    "domain":"General"
+    "name":"Stars"
   },
   {
     "id":76,
-    "name":"Storms",
-    "domain":"General"
+    "name":"Storms"
   },
   {
     "id":77,
-    "name":"Trees",
-    "domain":"General"
+    "name":"Trees"
   },
   {
     "id":78,
-    "name":"Viruses",
-    "domain":"General"
+    "name":"Viruses"
   },
   {
     "id":79,
-    "name":"Volcanoes",
-    "domain":"General"
+    "name":"Volcanoes"
   },
   {
     "id":80,
-    "name":"Weather Phenomena",
-    "domain":"General"
+    "name":"Weather Phenomena"
   }
 ]

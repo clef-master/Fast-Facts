@@ -23,7 +23,6 @@ def build_categories() -> None:
     out_df = pd.DataFrame({
         "id": range(1, len(names) + 1),
         "name": names.values,
-        "domain": "General",
     })
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True) # Create src/data folder
