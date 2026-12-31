@@ -31,7 +31,7 @@ function App() {
         <div
             style={{
             display: 'grid',
-            gridTemplateColumns: '1.5fr repeat(5, 1fr)',
+            gridTemplateColumns: '2fr repeat(5, 1fr)',
             gap: '8px',
             alignItems: 'center',
             }}
