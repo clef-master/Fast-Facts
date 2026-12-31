@@ -26,9 +26,6 @@ function App() {
 
     return (
         <div style={{ maxWidth: '850px', margin: '0 auto', padding: '1rem' }}>
-        <button onClick={handleNewBoard} style={{ marginBottom: '1rem' }}>
-            New Board
-        </button>
 
         {/* 6 columns: 1 for category names + 5 for letters */}
         <div
@@ -66,6 +63,9 @@ function App() {
                 ))}
             </Fragment>
             ))}
+             <button onClick={handleNewBoard} style={{ marginBottom: '1rem' }}>
+            New Board
+            </button>
         </div>
         </div>
     );
