@@ -20,7 +20,7 @@ export const generateBoard = (): ffTypes.GameBoard => {
     let boardGen: ffTypes.GameBoard;
 
     let letters: ffTypes.Letter[] = shuffle([...alphabet]).slice(0,5) as ffTypes.Letter[];
-    let categories = shuffle(allCats).slice(0,5);
+    let categories = shuffle([...allCats]).slice(0,5);
 
     boardGen = {
         letters,
